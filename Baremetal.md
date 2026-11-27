@@ -1,4 +1,5 @@
-# Baremetal — resolución de la práctica
+# Baremetal — Resolución de la práctica
+# Anmol José Singh Castiñeira
 
 > **Nota sobre la elaboración:** He utilizado ChatGPT para mejorar ligeramente la maquetación y la claridad de las explicaciones de este documento. Las capturas y los textos originales son míos, y la práctica la he resuelto yo.
 
